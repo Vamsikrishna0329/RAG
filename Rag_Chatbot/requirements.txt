@@ -1,0 +1,15 @@
+streamlit
+sentence-transformers
+langchain
+langchain-community
+PyMuPDF
+python-docx
+huggingface-hub
+ctransformers
+groq
+chromadb
+pypdf
+dotenv
+PyPDF2
+langchain-groq
+python-dotenv
